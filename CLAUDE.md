@@ -15,6 +15,10 @@ Vite + React + TypeScript study app, fully static (no accounts, no backend), dep
 - `supabase-archive/` holds the removed Supabase auth/submissions code for reuse elsewhere. Don't import it from `src/`.
 
 ## Skills
-`migrate-week-content` in `.claude/skills/`.
+In `.claude/skills/`:
+- `build-week-from-deck`: new week from an original slide deck (or several merged), house style, verification scripts in its `scripts/`.
+- `simplify-week`: make sections simpler on the running example with easier, progress-safe questions.
+- `official-document-page`: render an official document (e.g. guidelines PDF) as written, downloadable.
+- `migrate-week-content`: port a week from the old static site.
 
 Roadmap: `docs/PLAN.md`.
